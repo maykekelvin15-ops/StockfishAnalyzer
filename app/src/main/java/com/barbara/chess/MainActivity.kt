@@ -171,7 +171,7 @@ private object StockfishEngine {
             val depthText = Regex("\\bdepth (\\d+)").find(lastInfo)?.groupValues?.get(1) ?: "?"
             val score = Regex("\\bscore (cp -?\\d+|mate -?\\d+)").find(lastInfo)?.groupValues?.get(1) ?: "indisponível"
             val pv = Regex("\\bpv (.+)$").find(lastInfo)?.groupValues?.get(1) ?: "indisponível"
-            "Melhor lance: $bestMove\nAvaliação: $score\nProfundidade: $depthText\nVariação principal: $pv\n\nAnálise feita localmente pelo Stockfish."
+            return "Melhor lance: $bestMove\nAvaliação: $score\nProfundidade: $depthText\nVariação principal: $pv\n\nAnálise feita localmente pelo Stockfish."
         } finally {
             try { input.write("quit\n"); input.flush() } catch (_: Exception) {}
             process.destroy()
