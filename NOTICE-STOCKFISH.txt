@@ -1,0 +1,5 @@
+This application is designed to bundle Stockfish, a free and strong UCI chess engine.
+Stockfish is licensed under GNU General Public License version 3 (GPLv3).
+Official source: https://github.com/official-stockfish/Stockfish
+License text: https://www.gnu.org/licenses/gpl-3.0.html
+The Stockfish executable is fetched separately by scripts/prepare-engine.sh from the official Stockfish sf_19 Android ARM64 release asset.
